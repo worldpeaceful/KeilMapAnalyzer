@@ -1,0 +1,46 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.spec
+*.log
+
+# Local Codex/agent state
+.agents/
+.codex/
+
+# IDE/editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Firmware and Keil build outputs, often project-sensitive
+*.map
+*.sct
+*.axf
+*.elf
+*.hex
+*.bin
+*.lst
+*.crf
+*.d
+*.o
+*.obj
+*.lib
+*.bak
+*.dep
+*.uvguix.*
+
+# Keep intentionally sanitized examples by force-adding them if needed.

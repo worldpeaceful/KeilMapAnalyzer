@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "keil-map-analyzer"
+version = "0.1.0"
+description = "Keil MAP file analyzer with CLI and Windows GUI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+  { name = "MapAnalysis contributors" }
+]
+keywords = ["keil", "map", "stm32", "gd32", "embedded", "memory-analysis"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Win32 (MS Windows)",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Embedded Systems",
+  "Topic :: Software Development :: Build Tools"
+]
+
+[project.optional-dependencies]
+gui = ["PySide6>=6.7"]
+build = ["pyinstaller>=6.0"]
+
+[project.scripts]
+keil-map-analyzer = "analyze_keil_map:main"
+keil-map-analyzer-gui = "keil_map_gui:main"
+
+[tool.setuptools]
+py-modules = ["analyze_keil_map", "keil_map_gui"]
