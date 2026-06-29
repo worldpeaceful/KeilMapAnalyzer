@@ -2,6 +2,18 @@
 
 一个面向嵌入式工程的 Keil `.map` 文件分析工具，支持命令行和 Windows 桌面 GUI。它可以快速查看 Flash/RAM 占用、scatter 区域占用、模块排行、符号排行、Stack/Heap 预留、阈值报警和可疑占用提示。
 
+## 直接下载 Windows 程序
+
+如果只是使用 GUI 工具，不需要安装 Python 环境，可以在 GitHub Releases 中下载已经打包好的 Windows 可执行程序：
+
+[下载 Windows exe](https://github.com/worldpeaceful/KeilMapAnalyzer/releases)
+
+下载后直接运行 `KeilMapAnalyzer-*.exe` 即可。源码仓库主要保存脚本和工程文件，Windows exe 建议通过 Releases 发布和下载。
+
+## 软件截图
+
+![Keil MAP Analyzer GUI](docs/images/gui-overview.png)
+
 ## 功能特性
 
 - 递归扫描目录中的 `.map` 文件
